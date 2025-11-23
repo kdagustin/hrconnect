@@ -1,0 +1,60 @@
+import React from 'react';
+import { 
+  Folder, 
+  FileText, 
+  Calendar, 
+  Briefcase, 
+  BookOpen, 
+  Search, 
+  ChevronRight, 
+  Home,
+  FileSpreadsheet,
+  FileImage,
+  ArrowLeft,
+  X,
+  Download,
+  Bot,
+  Upload,
+  Trash2,
+  Edit2,
+  Plus,
+  Save,
+  MoreVertical,
+  Settings,
+  Camera,
+  LogOut,
+  User,
+  IdCard,
+  GraduationCap,
+  Hash
+} from 'lucide-react';
+
+export const Icons = {
+  Folder,
+  FileText,
+  Calendar, // For Schedules
+  Briefcase, // For Faculty Loading
+  BookOpen, // For Syllabus
+  Search,
+  ChevronRight,
+  Home,
+  FileSpreadsheet,
+  FileImage,
+  ArrowLeft,
+  X,
+  Download,
+  Bot,
+  Upload,
+  Trash2,
+  Edit2,
+  Plus,
+  Save,
+  MoreVertical,
+  Settings,
+  Camera,
+  LogOut,
+  User,
+  IdCard,
+  GraduationCap,
+  Hash
+};
